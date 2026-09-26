@@ -1,0 +1,196 @@
+// Schema do banco de dados da Zer01 Conceito.
+// Banco: PostgreSQL (Docker em desenvolvimento, Neon em produção).
+// Depois de editar este arquivo, rode: npm run db:migrate
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  // A URL do banco agora fica em prisma.config.ts (exigência do Prisma 7).
+}
+
+// =========================================================
+// CATÁLOGO
+// =========================================================
+
+model Category {
+  id        String    @id @default(cuid())
+  nome      String
+  slug      String    @unique
+  // Imagem de capa usada nos cards de categoria da home (opcional).
+  imagemUrl String?
+  ativo     Boolean   @default(true)
+  ordem     Int       @default(0)
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  produtos  Product[]
+
+  @@map("categories")
+}
+
+model Product {
+  id        String  @id @default(cuid())
+  nome      String
+  slug      String  @unique
+  descricao String
+  marca     String  @default("Zer01 Conceito")
+
+  preco            Decimal @db.Decimal(10, 2)
+  precoPromocional Decimal? @db.Decimal(10, 2)
+
+  estoque       Int @default(0)
+  estoqueMinimo Int @default(3)
+
+  // Simplificação intencional (mesmo modelo da versão anterior): tamanhos e cores
+  // são listas de opções do produto, com um único nível de estoque agregado.
+  // Evoluir para estoque por variação (tamanho+cor) é uma extensão natural do
+  // schema no futuro (viraria uma tabela ProductVariant à parte).
+  tamanhos String[]
+  cores    String[]
+
+  ativo    Boolean @default(true)
+  destaque Boolean @default(false)
+
+  categoriaId String
+  categoria   Category @relation(fields: [categoriaId], references: [id], onDelete: Restrict)
+
+  imagens     ProductImage[]
+  itensPedido OrderItem[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([categoriaId])
+  @@index([ativo])
+  @@map("products")
+}
+
+model ProductImage {
+  id        String @id @default(cuid())
+  url       String
+  ordem     Int    @default(0)
+  productId String
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+  @@map("product_images")
+}
+
+// =========================================================
+// CLIENTES E PEDIDOS
+// =========================================================
+
+model Customer {
+  id       String  @id @default(cuid())
+  nome     String
+  telefone String  @unique
+  email    String?
+  cidade   String?
+
+  pedidos Order[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("customers")
+}
+
+enum OrderStatus {
+  PENDENTE
+  CONFIRMADO
+  EM_PREPARACAO
+  PRONTO
+  CONCLUIDO
+  CANCELADO
+}
+
+enum TipoRecebimento {
+  RETIRADA
+  ENTREGA
+}
+
+model Order {
+  id     String @id @default(cuid())
+  numero Int    @unique @default(autoincrement())
+
+  customerId      String
+  customer        Customer @relation(fields: [customerId], references: [id])
+  nomeCliente     String
+  telefoneCliente String
+
+  itens OrderItem[]
+
+  subtotal   Decimal @db.Decimal(10, 2)
+  descontos  Decimal @default(0) @db.Decimal(10, 2)
+  total      Decimal @db.Decimal(10, 2)
+
+  tipoRecebimento TipoRecebimento @default(RETIRADA)
+  endereco        Json?
+  observacao      String?
+
+  status OrderStatus @default(PENDENTE)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status])
+  @@index([customerId])
+  @@map("orders")
+}
+
+model OrderItem {
+  id      String @id @default(cuid())
+  orderId String
+  order   Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  productId String
+  product   Product @relation(fields: [productId], references: [id])
+
+  // Snapshot do produto no momento da compra (o produto pode mudar de nome/preço depois)
+  nomeProduto String
+  tamanho     String?
+  cor         String?
+  quantidade  Int
+
+  precoUnitario Decimal @db.Decimal(10, 2)
+  subtotal      Decimal @db.Decimal(10, 2)
+
+  @@index([orderId])
+  @@index([productId])
+  @@map("order_items")
+}
+
+// =========================================================
+// ADMINISTRAÇÃO
+// =========================================================
+
+model AdminUser {
+  id        String   @id @default(cuid())
+  nome      String
+  email     String   @unique
+  senhaHash String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("admin_users")
+}
+
+model StoreSettings {
+  // Linha única de configurações (padrão "default").
+  id String @id @default("default")
+
+  nomeLoja  String
+  whatsapp  String
+  telefone  String
+  endereco  String
+  horario   String
+  instagram String
+  descricao String
+
+  updatedAt DateTime @updatedAt
+
+  @@map("store_settings")
+}

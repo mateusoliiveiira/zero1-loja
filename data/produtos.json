@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "nome": "Camiseta Oversized Preta",
+    "categoria": "Camisetas",
+    "preco": 89.90,
+    "precoOriginal": null,
+    "descricao": "Camiseta oversized 100% algodão penteado, modelagem ampla e caimento streetwear. Estampa discreta do emblema Zer01 no peito. Aquela básica que não pode faltar no guarda-roupa de quem é o 01 da parada.",
+    "imagem": "images/produtos/camiseta-oversized-preta.jpg",
+    "imagens": [
+      "images/produtos/camiseta-oversized-preta.jpg",
+      "images/produtos/camiseta-oversized-preta-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Branco"],
+    "estoque": 15,
+    "novidade": false,
+    "promocao": false,
+    "destaque": true,
+    "dataCadastro": "2026-06-10"
+  },
+  {
+    "id": 2,
+    "nome": "Camiseta Streetwear Gold Print",
+    "categoria": "Camisetas",
+    "preco": 99.90,
+    "precoOriginal": null,
+    "descricao": "Camiseta com estampa exclusiva em dourado, tecido macio e reforçado nas costuras. Peça statement pra quem gosta de se destacar sem esforço.",
+    "imagem": "images/produtos/camiseta-streetwear-gold.jpg",
+    "imagens": [
+      "images/produtos/camiseta-streetwear-gold.jpg",
+      "images/produtos/camiseta-streetwear-gold-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Cinza"],
+    "estoque": 8,
+    "novidade": true,
+    "promocao": false,
+    "destaque": true,
+    "dataCadastro": "2026-08-20"
+  },
+  {
+    "id": 3,
+    "nome": "Camiseta Basic Ribbed",
+    "categoria": "Camisetas",
+    "preco": 79.90,
+    "precoOriginal": 99.90,
+    "descricao": "Camiseta em malha canelada, corte justo e moderno. Versátil pra qualquer produção, do casual ao despojado.",
+    "imagem": "images/produtos/camiseta-basic-ribbed.jpg",
+    "imagens": [
+      "images/produtos/camiseta-basic-ribbed.jpg",
+      "images/produtos/camiseta-basic-ribbed-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Branco", "Bordô"],
+    "estoque": 20,
+    "novidade": false,
+    "promocao": true,
+    "destaque": false,
+    "dataCadastro": "2026-05-02"
+  },
+  {
+    "id": 4,
+    "nome": "Camiseta Manga Longa Conceito",
+    "categoria": "Camisetas",
+    "preco": 109.90,
+    "precoOriginal": null,
+    "descricao": "Manga longa em algodão pesado, ideal pra estações mais frias sem abrir mão do estilo. Detalhe bordado com o símbolo da marca.",
+    "imagem": "images/produtos/camiseta-manga-longa-conceito.jpg",
+    "imagens": [
+      "images/produtos/camiseta-manga-longa-conceito.jpg",
+      "images/produtos/camiseta-manga-longa-conceito-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Branco"],
+    "estoque": 11,
+    "novidade": false,
+    "promocao": false,
+    "destaque": false,
+    "dataCadastro": "2026-04-18"
+  },
+  {
+    "id": 5,
+    "nome": "Calça Cargo Jogger",
+    "categoria": "Calças",
+    "preco": 159.90,
+    "precoOriginal": null,
+    "descricao": "Cargo jogger com múltiplos bolsos, elástico no punho e tecido resistente. Conforto e atitude em uma peça só.",
+    "imagem": "images/produtos/calca-cargo-jogger.jpg",
+    "imagens": [
+      "images/produtos/calca-cargo-jogger.jpg",
+      "images/produtos/calca-cargo-jogger-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Bege"],
+    "estoque": 12,
+    "novidade": false,
+    "promocao": false,
+    "destaque": true,
+    "dataCadastro": "2026-06-25"
+  },
+  {
+    "id": 6,
+    "nome": "Calça Wide Leg Denim",
+    "categoria": "Calças",
+    "preco": 189.90,
+    "precoOriginal": null,
+    "descricao": "Jeans wide leg de lavagem exclusiva, cintura média e caimento largo. A queridinha da temporada.",
+    "imagem": "images/produtos/calca-wide-leg-denim.jpg",
+    "imagens": [
+      "images/produtos/calca-wide-leg-denim.jpg",
+      "images/produtos/calca-wide-leg-denim-2.jpg"
+    ],
+    "tamanhos": ["36", "38", "40", "42"],
+    "cores": ["Azul", "Preto"],
+    "estoque": 6,
+    "novidade": true,
+    "promocao": false,
+    "destaque": false,
+    "dataCadastro": "2026-08-28"
+  },
+  {
+    "id": 7,
+    "nome": "Calça Moletom Jogger",
+    "categoria": "Calças",
+    "preco": 139.90,
+    "precoOriginal": 169.90,
+    "descricao": "Jogger em moletom flanelado, super confortável para o dia a dia. Punho elástico e cordão de ajuste.",
+    "imagem": "images/produtos/calca-moletom-jogger.jpg",
+    "imagens": [
+      "images/produtos/calca-moletom-jogger.jpg",
+      "images/produtos/calca-moletom-jogger-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Cinza"],
+    "estoque": 14,
+    "novidade": false,
+    "promocao": true,
+    "destaque": false,
+    "dataCadastro": "2026-03-30"
+  },
+  {
+    "id": 8,
+    "nome": "Calça Alfaiataria Slim",
+    "categoria": "Calças",
+    "preco": 169.90,
+    "precoOriginal": null,
+    "descricao": "Alfaiataria slim com tecido de caimento impecável. Para quem quer elevar o visual sem perder a essência streetwear.",
+    "imagem": "images/produtos/calca-alfaiataria-slim.jpg",
+    "imagens": [
+      "images/produtos/calca-alfaiataria-slim.jpg",
+      "images/produtos/calca-alfaiataria-slim-2.jpg"
+    ],
+    "tamanhos": ["38", "40", "42", "44"],
+    "cores": ["Preto"],
+    "estoque": 8,
+    "novidade": false,
+    "promocao": false,
+    "destaque": false,
+    "dataCadastro": "2026-02-14"
+  },
+  {
+    "id": 9,
+    "nome": "Shorts Cargo Tático",
+    "categoria": "Shorts",
+    "preco": 99.90,
+    "precoOriginal": null,
+    "descricao": "Shorts cargo com bolsos táticos e tecido resistente a dobras. Perfeito pra combinar praticidade e estilo.",
+    "imagem": "images/produtos/shorts-cargo-tatico.jpg",
+    "imagens": [
+      "images/produtos/shorts-cargo-tatico.jpg",
+      "images/produtos/shorts-cargo-tatico-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G"],
+    "cores": ["Preto", "Verde"],
+    "estoque": 10,
+    "novidade": false,
+    "promocao": false,
+    "destaque": false,
+    "dataCadastro": "2026-07-05"
+  },
+  {
+    "id": 10,
+    "nome": "Shorts Moletom Basic",
+    "categoria": "Shorts",
+    "preco": 79.90,
+    "precoOriginal": null,
+    "descricao": "Shorts em moletom leve, elástico confortável e caimento reto. Ideal pros dias quentes sem abrir mão do conceito.",
+    "imagem": "images/produtos/shorts-moletom-basic.jpg",
+    "imagens": [
+      "images/produtos/shorts-moletom-basic.jpg",
+      "images/produtos/shorts-moletom-basic-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Cinza"],
+    "estoque": 14,
+    "novidade": true,
+    "promocao": false,
+    "destaque": false,
+    "dataCadastro": "2026-08-15"
+  },
+  {
+    "id": 11,
+    "nome": "Moletom Canguru Oversized",
+    "categoria": "Moletons",
+    "preco": 179.90,
+    "precoOriginal": null,
+    "descricao": "Moletom canguru oversized, forro felpudo e capuz reforçado. O queridinho da coleção pra encarar o frio com estilo.",
+    "imagem": "images/produtos/moletom-canguru-oversized.jpg",
+    "imagens": [
+      "images/produtos/moletom-canguru-oversized.jpg",
+      "images/produtos/moletom-canguru-oversized-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Cinza", "Bordô"],
+    "estoque": 9,
+    "novidade": false,
+    "promocao": false,
+    "destaque": true,
+    "dataCadastro": "2026-05-22"
+  },
+  {
+    "id": 12,
+    "nome": "Moletom Careca Gold Line",
+    "categoria": "Moletons",
+    "preco": 199.90,
+    "precoOriginal": null,
+    "descricao": "Moletom careca com bordado dourado exclusivo Zer01. Peça premium com acabamento impecável.",
+    "imagem": "images/produtos/moletom-careca-gold-line.jpg",
+    "imagens": [
+      "images/produtos/moletom-careca-gold-line.jpg",
+      "images/produtos/moletom-careca-gold-line-2.jpg"
+    ],
+    "tamanhos": ["M", "G", "GG"],
+    "cores": ["Preto"],
+    "estoque": 5,
+    "novidade": true,
+    "promocao": false,
+    "destaque": true,
+    "dataCadastro": "2026-08-30"
+  },
+  {
+    "id": 13,
+    "nome": "Moletom Zip Premium",
+    "categoria": "Moletons",
+    "preco": 229.90,
+    "precoOriginal": 259.90,
+    "descricao": "Moletom com zíper premium, forro interno felpudo e bolsos frontais. Conforto de sobra pra qualquer rotina.",
+    "imagem": "images/produtos/moletom-zip-premium.jpg",
+    "imagens": [
+      "images/produtos/moletom-zip-premium.jpg",
+      "images/produtos/moletom-zip-premium-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Cinza"],
+    "estoque": 7,
+    "novidade": false,
+    "promocao": true,
+    "destaque": false,
+    "dataCadastro": "2026-04-10"
+  },
+  {
+    "id": 14,
+    "nome": "Jaqueta Corta Vento Zer01",
+    "categoria": "Jaquetas",
+    "preco": 249.90,
+    "precoOriginal": null,
+    "descricao": "Corta vento impermeável com capuz e forro leve. Proteção contra o tempo sem perder a atitude streetwear.",
+    "imagem": "images/produtos/jaqueta-corta-vento-zer01.jpg",
+    "imagens": [
+      "images/produtos/jaqueta-corta-vento-zer01.jpg",
+      "images/produtos/jaqueta-corta-vento-zer01-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Amarelo"],
+    "estoque": 7,
+    "novidade": false,
+    "promocao": false,
+    "destaque": true,
+    "dataCadastro": "2026-06-02"
+  },
+  {
+    "id": 15,
+    "nome": "Jaqueta Jeans Oversized",
+    "categoria": "Jaquetas",
+    "preco": 279.90,
+    "precoOriginal": null,
+    "descricao": "Jaqueta jeans oversized com lavagem exclusiva e botões emborrachados com o emblema da marca.",
+    "imagem": "images/produtos/jaqueta-jeans-oversized.jpg",
+    "imagens": [
+      "images/produtos/jaqueta-jeans-oversized.jpg",
+      "images/produtos/jaqueta-jeans-oversized-2.jpg"
+    ],
+    "tamanhos": ["M", "G", "GG"],
+    "cores": ["Azul"],
+    "estoque": 4,
+    "novidade": true,
+    "promocao": false,
+    "destaque": false,
+    "dataCadastro": "2026-08-05"
+  },
+  {
+    "id": 16,
+    "nome": "Jaqueta Bomber Premium",
+    "categoria": "Jaquetas",
+    "preco": 299.90,
+    "precoOriginal": 349.90,
+    "descricao": "Bomber premium com acabamento em couro sintético nos punhos e gola. Peça de impacto pra fechar qualquer look.",
+    "imagem": "images/produtos/jaqueta-bomber-premium.jpg",
+    "imagens": [
+      "images/produtos/jaqueta-bomber-premium.jpg",
+      "images/produtos/jaqueta-bomber-premium-2.jpg"
+    ],
+    "tamanhos": ["P", "M", "G", "GG"],
+    "cores": ["Preto"],
+    "estoque": 5,
+    "novidade": false,
+    "promocao": true,
+    "destaque": true,
+    "dataCadastro": "2026-03-12"
+  },
+  {
+    "id": 17,
+    "nome": "Boné Aba Reta Zer01",
+    "categoria": "Acessórios",
+    "preco": 69.90,
+    "precoOriginal": null,
+    "descricao": "Boné aba reta com bordado 3D do emblema Zer01. Fechamento em snapback ajustável.",
+    "imagem": "images/produtos/bone-aba-reta-zer01.jpg",
+    "imagens": [
+      "images/produtos/bone-aba-reta-zer01.jpg",
+      "images/produtos/bone-aba-reta-zer01-2.jpg"
+    ],
+    "tamanhos": ["Único"],
+    "cores": ["Preto", "Branco"],
+    "estoque": 25,
+    "novidade": false,
+    "promocao": false,
+    "destaque": true,
+    "dataCadastro": "2026-05-15"
+  },
+  {
+    "id": 18,
+    "nome": "Gorro Trico Gold Line",
+    "categoria": "Acessórios",
+    "preco": 59.90,
+    "precoOriginal": null,
+    "descricao": "Gorro em tricô grosso com etiqueta bordada dourada. Esquenta com estilo nos dias frios.",
+    "imagem": "images/produtos/gorro-trico-gold-line.jpg",
+    "imagens": [
+      "images/produtos/gorro-trico-gold-line.jpg",
+      "images/produtos/gorro-trico-gold-line-2.jpg"
+    ],
+    "tamanhos": ["Único"],
+    "cores": ["Preto"],
+    "estoque": 18,
+    "novidade": true,
+    "promocao": false,
+    "destaque": false,
+    "dataCadastro": "2026-07-22"
+  },
+  {
+    "id": 19,
+    "nome": "Mochila Streetwear Urbana",
+    "categoria": "Acessórios",
+    "preco": 189.90,
+    "precoOriginal": null,
+    "descricao": "Mochila com compartimento para notebook, tecido impermeável e alças acolchoadas. Praticidade pro corre do dia a dia.",
+    "imagem": "images/produtos/mochila-streetwear-urbana.jpg",
+    "imagens": [
+      "images/produtos/mochila-streetwear-urbana.jpg",
+      "images/produtos/mochila-streetwear-urbana-2.jpg"
+    ],
+    "tamanhos": ["Único"],
+    "cores": ["Preto"],
+    "estoque": 6,
+    "novidade": false,
+    "promocao": false,
+    "destaque": false,
+    "dataCadastro": "2026-04-28"
+  },
+  {
+    "id": 20,
+    "nome": "Meia Cano Alto Kit 3",
+    "categoria": "Acessórios",
+    "preco": 39.90,
+    "precoOriginal": 49.90,
+    "descricao": "Kit com 3 pares de meias cano alto, tecido reforçado no calcanhar e detalhe bordado Zer01.",
+    "imagem": "images/produtos/meia-cano-alto-kit3.jpg",
+    "imagens": [
+      "images/produtos/meia-cano-alto-kit3.jpg",
+      "images/produtos/meia-cano-alto-kit3-2.jpg"
+    ],
+    "tamanhos": ["Único"],
+    "cores": ["Preto", "Branco"],
+    "estoque": 30,
+    "novidade": false,
+    "promocao": true,
+    "destaque": false,
+    "dataCadastro": "2026-06-18"
+  }
+]

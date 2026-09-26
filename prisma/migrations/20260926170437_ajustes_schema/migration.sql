@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "products" ALTER COLUMN "tamanhos" DROP DEFAULT,
+ALTER COLUMN "cores" DROP DEFAULT;

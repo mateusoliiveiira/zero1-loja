@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 90" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Zer01 Conceito</title>
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1d789"/>
+      <stop offset="50%" stop-color="#c9a227"/>
+      <stop offset="100%" stop-color="#8a6a12"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(2,5)">
+    <polygon points="40,2 78,40 40,78 2,40" fill="none" stroke="url(#goldGrad)" stroke-width="4"/>
+    <line x1="40" y1="2" x2="40" y2="78" stroke="url(#goldGrad)" stroke-width="3"/>
+    <line x1="2" y1="40" x2="46" y2="62" stroke="url(#goldGrad)" stroke-width="3"/>
+    <circle cx="40" cy="40" r="4.5" fill="url(#goldGrad)"/>
+  </g>
+
+  <text x="96" y="42" font-family="'Poppins', 'Arial Black', sans-serif" font-weight="700" font-size="34" fill="#f5f5f5" letter-spacing="1">ZER<tspan fill="url(#goldGrad)">01</tspan></text>
+  <text x="97" y="66" font-family="'Poppins', Arial, sans-serif" font-weight="500" font-size="16" letter-spacing="6" fill="url(#goldGrad)">CONCEITO</text>
+</svg>
