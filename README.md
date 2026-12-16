@@ -2,6 +2,16 @@
 
 Loja virtual da **Zer01 Conceito** (moda streetwear) com catálogo, carrinho, favoritos e checkout que **finaliza o pedido pelo WhatsApp**, além de um **painel administrativo** completo para gerenciar produtos, categorias, estoque, pedidos e clientes.
 
+[Visitar a loja](https://zero1-loja-nextjs.vercel.app) · [Explorar o catálogo](https://zero1-loja-nextjs.vercel.app/produtos) · [Ver o checkout](src/app/api/checkout/route.ts) · [Consultar a lógica de estoque](src/lib/repositories/orders.ts)
+
+## Do carrinho ao WhatsApp
+
+1. O navegador envia os produtos, as variações e as quantidades. O servidor consulta os preços atuais no PostgreSQL.
+2. O serviço de pedidos verifica a disponibilidade e registra o pedido e a baixa de estoque em uma única transação. Se faltar um item, a operação inteira é desfeita.
+3. A mensagem do WhatsApp é montada com os dados gravados. O envio fica a cargo do cliente.
+
+Para conferir o comportamento em desenvolvimento, use um banco local e tente comprar dois itens quando apenas um deles tiver estoque suficiente. O resultado esperado é que o pedido seja recusado e o estoque dos dois produtos permaneça inalterado.
+
 ## ✨ Funcionalidades
 
 ### Loja (área pública)
@@ -23,8 +33,7 @@ Loja virtual da **Zer01 Conceito** (moda streetwear) com catálogo, carrinho, fa
 - **Clientes**: cadastro gerado automaticamente a partir dos pedidos
 - **Configurações** da loja (nome, WhatsApp etc.)
 
-### Segurança no checkout
-O front-end envia apenas IDs, quantidades e variações — **nunca preços**. O servidor busca cada produto no banco, valida preço e estoque, grava o pedido e só então monta a mensagem do WhatsApp a partir dos dados salvos. Toda entrada é validada com **Zod**.
+A validação dos dados do checkout usa Zod.
 
 ## 🛠️ Tecnologias
 
